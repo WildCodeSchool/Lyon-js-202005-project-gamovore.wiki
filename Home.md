@@ -1,4 +1,4 @@
-# Welcome to the Gamovore wiki!
+# Welcome to the Gamovore wiki! ![Kwak!](https://i.imgur.com/DDvIm9A.png)
 
 **Gamovore** is a [ReactJs](https://reactjs.org/docs/getting-started.html)/[Firebase](https://firebase.google.com/?hl=en) app that uses the [IGDB API v3](https://api-docs.igdb.com/#about).
 
