@@ -26,6 +26,7 @@ The _"nice to have"_ features would be:
 * A **validation system** for the sign up
 * A **pagination system** for the game list
 * **Filters** for the game list but using gamovores as a criteria (i.e availabilities, play-style etc.)
+* A **phone/tablet version** (either as a "simple" responsive version of the desktop app, or a [React Native](https://reactnative.dev/) version)
 
 ***
 # The devs
