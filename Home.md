@@ -19,7 +19,7 @@ The main features for our MVP are:
 * An **editable profile page** for each user
 * A manageable (add/remove) **game collection** per user
 * A manageable (add/remove) **friend/gamovore list** per user
-* An asynchronous **chat system** to let the users communicate
+* An synchronous **chat system** to let the users communicate
 
 The _"nice to have"_ features would be, in no specific order of priority:
 * A **notification system** for the chat
