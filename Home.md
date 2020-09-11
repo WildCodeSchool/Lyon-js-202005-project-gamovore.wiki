@@ -11,15 +11,15 @@ It is a school project for the [Wild Code School of Lyon](https://www.wildcodesc
 **Gamovore** is a desktop first app to **find new players** for the games you play, depending on your availabilities, the platforms you own etc. 
 
 The main features for our MVP are:
-* A **game list** imported from IGDB
-* A **search bar** for the games
-* **Filters** for the game list
-* A **sign up** system
-* An **authentification** system
-* An **editable profile page** for each user
-* A manageable (add/remove) **game collection** per user
-* A manageable (add/remove) **friend/gamovore list** per user
-* An synchronous **chat system** to let the users communicate
+* A **game list** imported from IGDB ✓
+* A **search bar** for the games ✓
+* **Filters** for the game list ✓
+* A **sign up** system ✓
+* An **authentification** system ✓
+* An **editable profile page** for each user ✓
+* A manageable (add/remove) **game collection** per user ✓
+* A manageable (add/remove) **friend/gamovore list** per user ✓
+* An synchronous **chat system** to let the users communicate ✓
 
 The _"nice to have"_ features would be, in no specific order of priority:
 * A **notification system** for the chat
