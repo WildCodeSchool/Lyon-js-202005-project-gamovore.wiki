@@ -25,9 +25,12 @@ The _"nice to have"_ features would be, in no specific order of priority:
 * A **notification system** for the chat
 * A **validation system** for the sign up
 * A **pagination system** for the game list
-* **Filters** for the game list but using gamovores as a criteria (i.e availabilities, play-style etc.)
+* **Filters** for the game list but using **gamovores as a criteria** (i.e availabilities, play-style etc.)
 * A **phone/tablet version** (either as a "simple" responsive version of the desktop app, or a [React Native](https://reactnative.dev/) version)
 * A **moderation system** (blocking/favoring players, badges or trophies for good deeds...)
+* A **gamovore** page with all the registered members of the site
+* **Filters and searchbar** for the gamovore page
+
 
 ***
 # The devs
